@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - SB Bank</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <header>
+        <h1>SB Bank - Admin Dashboard</h1>
+        <nav>
+            <a href="/admin/users">Users</a>
+            <a href="/admin/transactions">Transactions</a>
+            <a href="/admin/deposits">Deposits</a>
+            <a href="/admin/loans">Loans</a>
+            <a href="/logout">Logout</a>
+        </nav>
+    </header>
+    <p id="message" class="global-message"></p>
+    <main class="container">
+        <section class="dashboard">
+            <h2>Bank Overview</h2>
+            <div class="stats">
+                <div class="stat">
+                    <h3>Total Users</h3>
+                    <p id="totalUsers">0</p>
+                </div>
+                <div class="stat">
+                    <h3>Total Transactions</h3>
+                    <p id="totalTransactions">0</p>
+                </div>
+                <div class="stat">
+                    <h3>Total Deposits</h3>
+                    <p id="totalDeposits">0</p>
+                </div>
+                <div class="stat">
+                    <h3>Total Loans</h3>
+                    <p id="totalLoans">0</p>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2023 SB Bank. All rights reserved.</p>
+    </footer>
+    <script src="/js/script.js"></script>
+</body>
+</html>

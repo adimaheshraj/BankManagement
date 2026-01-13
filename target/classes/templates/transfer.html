@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transfer Money - SB Bank</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <header>
+        <h1>SB Bank - Transfer Money</h1>
+        <nav>
+            <a href="/dashboard">Dashboard</a>
+            <a href="/logout">Logout</a>
+        </nav>
+    </header>
+    <main class="container">
+        <section class="transfer-form card form">
+            <h2>Transfer Money</h2>
+            <form id="transferForm">
+                <label for="receiverAccountId">Receiver Account ID:</label>
+                <input type="text" id="receiverAccountId" required>
+                <label for="amount">Amount:</label>
+                <input type="number" id="amount" step="0.01" required>
+                <button type="submit" class="btn btn-primary">Transfer</button>
+            </form>
+            <p id="message"></p>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2023 SB Bank. All rights reserved.</p>
+    </footer>
+    <script src="/js/script.js"></script>
+</body>
+</html>
